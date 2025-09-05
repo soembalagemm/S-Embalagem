@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoEmbalagem2 - Premium Interativo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Montserrat',sans-serif;background:#1a1a1a;color:#fff;}
+h1,h2,h3{font-family:'Playfair Display',serif;margin:0;}
+p,ul{margin:0 0 15px 0;}
+
+/* Header */
+header{
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:#000;
+  padding:20px;
+}
+header h1{font-size:3rem;color:#D4AF37;margin-bottom:10px;letter-spacing:2px;}
+header p{font-size:1.2rem;color:#fff;max-width:600px;line-height:1.5;margin-bottom:30px;}
+.btn{padding:14px 30px;background:#D4AF37;color:#000;border:none;border-radius:50px;cursor:pointer;font-size:1rem;transition:0.3s;text-decoration:none;font-weight:600;box-shadow:0 4px 12px rgba(212,175,55,0.5);}
+.btn:hover{background:#e0c97f;}
+
+/* Tabs */
+.tabs-container{max-width:1000px;margin:50px auto;padding:0 20px;}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;margin-bottom:30px;}
+.tabs button{
+  background:#2b2b2b;color:#fff;border:none;padding:12px 25px;
+  cursor:pointer;font-size:1rem;margin:5px;border-radius:25px;
+  transition:0.3s;font-weight:600;box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+.tabs button:hover{background:#3c3c3c;}
+.tabs button.active{background:#D4AF37;color:#000;}
+
+/* Conteúdo abas */
+.tab-content{
+  opacity:0;transform:translateY(20px);max-height:0;overflow:hidden;
+  transition:opacity 0.6s ease, transform 0.6s ease, max-height 0.6s ease;
+  background:#fff;color:#111;padding:0 30px;border-radius:15px;margin-bottom:50px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+.tab-content.active{opacity:1;transform:translateY(0);max-height:3000px;padding:30px;}
+h2{font-size:1.8rem;margin-bottom:15px;color:#111;}
+h3{font-size:1.2rem;margin-bottom:8px;color:#333;}
+ul{padding-left:20px;}
+a{color:#D4AF37;text-decoration:none;}
+a:hover{color:#e0c97f;}
+
+/* Footer */
+footer{
+  background:#000;color:#fff;text-align:center;padding:25px 10px;font-size:0.9rem;
+}
+footer a{color:#D4AF37;font-weight:600;}
+footer a:hover{color:#e0c97f;}
+
+/* Responsividade */
+@media(max-width:768px){
+  header h1{font-size:2.2rem;}
+  header p{font-size:1rem;}
+  .tabs button{width:90%;text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SoEmbalagem2</h1>
+<p>Embalagens minimalistas e sofisticadas, perfeitas para todos os tipos de peças.</p>
+<a class="btn" href="#tabs">Explorar</a>
+</header>
+
+<div id="tabs" class="tabs-container">
+<div class="tabs">
+<button class="tab-link active" data-tab="quem-somos">Quem Somos / About Us</button>
+<button class="tab-link" data-tab="produtos">Produtos / Services</button>
+<button class="tab-link" data-tab="contactos">Contactos / Contacts</button>
+<button class="tab-link" data-tab="patroes">Patrões / Owners</button>
+</div>
+
+<!-- Quem Somos -->
+<div id="quem-somos" class="tab-content active">
+<h2>Quem Somos</h2>
+<p><strong>Português:</strong> A SÓ EMBALAGEM 2 – Anabela C.L.M. Queiroz - Unipessoal, Lda. é uma empresa comercial do setor dos acessórios para artigos sanitários e serviços de embalagem. Com 20 anos de experiência, tornou-se referência em soluções de embalagem e venda de acessórios, oferecendo qualidade, preços competitivos e atendimento personalizado.</p>
+<p><strong>English:</strong> SÓ EMBALAGEM 2 – Anabela C.L.M. Queiroz - Unipessoal, Lda. is a commercial company specialized in sanitary accessories and packaging services. With 20 years of experience, it became a reference in packaging solutions, providing quality, competitive prices, and personalized service.</p>
+</div>
+
+<!-- Produtos -->
+<div id="produtos" class="tab-content">
+<h2>Produtos / Services</h2>
+<p><strong>Português:</strong> Na SoEmbalagem2, oferecemos soluções de embalagem para todos os tipos de peças, garantindo proteção, organização e sofisticação.</p>
+<ul>
+<li><strong>Embalagem Personalizada:</strong> Sacos plásticos de tamanhos variados, adaptáveis às peças.</li>
+<li><strong>Montagem de Kits:</strong> Agrupamento de peças e parafusos para facilitar uso e distribuição.</li>
+<li><strong>Preparação para Transporte:</strong> Sacos resistentes, protegendo peças contra poeira e umidade.</li>
+<li><strong>Benefícios:</strong> Proteção eficiente, organização simples, economia de tempo e apresentação profissional.</li>
+</ul>
+<p><strong>English:</strong> At SoEmbalagem2, we provide packaging solutions for all types of parts, ensuring protection, organization, and sophistication.</p>
+<ul>
+<li><strong>Custom Packaging:</strong> Plastic bags of various sizes to fit your items.</li>
+<li><strong>Kit Assembly:</strong> Grouping parts and screws to facilitate usage and distribution.</li>
+<li><strong>Quick Identification:</strong> Labeling or separation by type for easy access.</li>
+<li><strong>Transport Preparation:</strong> Durable bags protecting items from dust and moisture.</li>
+<li><strong>Benefits:</strong> Efficient protection, simple organization, time saving, and professional presentation.</li>
+</ul>
+</div>
+
+<!-- Contactos -->
+<div id="contactos" class="tab-content">
+<h2>Contactos / Contacts</h2>
+<p><strong>Português:</strong> Para mais informações sobre os nossos serviços de embalagem ou parcerias, contacte-nos:</p>
+<p>Rua do Lameiro, nº2<br>Carvalhosa<br>3750-836 Valongo do Vouga<br>Portugal</p>
+<p>Email: <a href="mailto:soembalagem.2@hotmail.com">soembalagem.2@hotmail.com</a></p>
+<p>Telefone / Phone: +351 916615087</p>
+<p style="margin-top:15px; font-weight:600;">Estamos disponíveis para esclarecer todas as suas dúvidas e apresentar soluções personalizadas.</p>
+</div>
+
+<!-- Patrões -->
+<div id="patroes" class="tab-content">
+<h2>Patrões / Owners</h2>
+<p>Temporariamente indisponível. Para mais informações, contacte-nos através da aba de Contactos.</p>
+</div>
+
+</div>
+
+<footer>
+<p>&copy; 2025 SoEmbalagem2. Todos os direitos reservados. | Email: <a href="mailto:soembalagem.2@hotmail.com">soembalagem.2@hotmail.com</a> | Tel: +351 916615087</p>
+</footer>
+
+<script>
+const tabs=document.querySelectorAll('.tab-link');
+const contents=document.querySelectorAll('.tab-content');
+tabs.forEach(tab=>{
+tab.addEventListener('click',()=>{
+tabs.forEach(t=>t.classList.remove('active'));
+tab.classList.add('active');
+contents.forEach(c=>c.classList.remove('active'));
+const target=tab.getAttribute('data-tab');
+setTimeout(()=>{document.getElementById(target).classList.add('active');},50);
+});
+});
+</script>
+
+</body>
+</html>
